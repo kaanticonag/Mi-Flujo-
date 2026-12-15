@@ -1,0 +1,30 @@
+MI FLUJO - COMO INSTALARLA EN TU CELULAR
+
+A) Publicarla (una sola vez, gratis, con GitHub Pages)
+ 1. Descomprime este zip.
+ 2. Crea una cuenta en github.com y un repositorio público (ej. mi-flujo).
+ 3. "Add file" > "Upload files": sube TODOS los archivos sueltos (no la carpeta ni el zip). "Commit changes".
+ 4. Settings > Pages > Source: "Deploy from a branch" > rama main, carpeta / (root) > Save.
+ 5. En unos minutos aparece tu enlace: https://TU-USUARIO.github.io/mi-flujo/
+ El código queda público; tus gastos NO se suben, se quedan en tu celular.
+
+B) Instalarla
+ Android (Chrome): abre el enlace > menú de 3 puntos > "Instalar aplicación" o "Agregar a pantalla principal".
+ iPhone (Safari): abre el enlace > botón Compartir > "Agregar a inicio".
+
+C) Pasar los datos de tu versión anterior
+ La versión anterior no tiene botón de copia. No la borres.
+ En computadora con Chrome: abre este index.html nuevo en el MISMO navegador donde usabas el anterior.
+ Si aparecen tus datos: Perfil > Guardar copia, y restaura ese archivo en el celular.
+ Si ya la tenías publicada en una dirección web: sube los archivos nuevos a esa misma dirección y los datos siguen ahí.
+
+D) Cuidar tus datos
+ Haz Perfil > Guardar copia una vez al mes. Si borras los datos del navegador o cambias de celular, se pierden.
+
+E) Si cambias el código
+ En sw.js sube la versión (mi-flujo-v1 > mi-flujo-v2) para que el celular descargue lo nuevo.
+ estilos.css está compilado: una clase de Tailwind que no usabas antes no tendrá efecto hasta recompilarlo.
+
+F) Actualizar una versión ya publicada
+ En GitHub: entra a tu repositorio > Add file > Upload files > sube TODOS los archivos de nuevo (reemplazan a los anteriores) > Commit changes.
+ Espera 2 minutos. Cierra y vuelve a abrir la app en el celular (a veces dos veces) para que cargue la versión nueva. Tus datos no se tocan.
